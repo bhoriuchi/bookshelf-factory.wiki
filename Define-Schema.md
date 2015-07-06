@@ -5,6 +5,8 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
 ---
 ##### bookshelf-factory **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** Extensible Properties
 
+
+###### Relationships
 <table>
   <thead>
     <th>Property</th>
@@ -15,26 +17,26 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
     <tr>
       <td>hasOne</td>
       <td>Table/Model Name</td>
-      <td>foreignKey: &lt;foreingKey&gt;</td>
+      <td>foreignKey: &lt;foreignKey&gt;</td>
     </tr>
 
     <tr>
       <td>hasMany</td>
       <td>Table/Model Name</td>
-      <td>foreignKey: &lt;foreingKey&gt;</td>
+      <td>foreignKey: &lt;foreignKey&gt;</td>
     </tr>
 
     <tr>
       <td>belongsTo</td>
       <td>Table/Model Name</td>
-      <td>foreignKey: &lt;foreingKey&gt;</td>
+      <td>foreignKey: &lt;foreignKey&gt;</td>
     </tr>
 
     <tr>
       <td>belongsToMany</td>
       <td>Table/Model Name</td>
       <td>
-        foreignKey: &lt;foreingKey&gt;
+        foreignKey: &lt;foreignKey&gt;
         <br>
         otherKey: &lt;otherKey&gt;
         <br>
@@ -42,5 +44,29 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
       </td>
     </tr>
 
+  </tbody>
+</table>
+
+<br>
+###### [bookshelf.js](http://bookshelfjs.org/) model
+*By default bookshelf-factory already extends idAttribute and tableName for you, along with determining withRelated for each model*
+
+<table>
+  <thead>
+    <th>Property</th>
+    <th>bookshelf.js property</th>
+    <th>Value</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>extendProto</td>
+      <td>protoProps of bookshelf.Model.extend()</td>
+      <td>object or function</td>
+    </tr>
+    <tr>
+      <td>extendClass</td>
+      <td>classProperties of bookshelf.Model.extend()</td>
+      <td>object or function</td>
+    </tr>
   </tbody>
 </table>
