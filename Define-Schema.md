@@ -71,6 +71,9 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
   </tbody>
 </table>
 
+<br>
+###### Views
+To define a view, for each column that will participate in the view add a ***views*** property. The value of the property should be an array of view names the column will participate in. For columns that define a relationship to another model, all properties of that model will participate in the specified view unless the related model has the view defined on 1 or more properties in that model
 
 ---
 ##### Example
@@ -82,7 +85,7 @@ var c = factory.schemer.constants;
 var schema = {
   survivor: {
     sid: {type: c.type.integer, primary: true, increments: true, views: ['summary']},
-    name: {type: c.type.string, size: 100, views: ['summary']},
+    name: {type: c.type.string, size: 100, views: ['summary', 'minimum']},
     groups: {belongsToMany: 'group', views: ['summary']},
     station_id: {type: c.type.integer},
     station: {belongsTo: 'station', views: ['summary']},
@@ -90,15 +93,15 @@ var schema = {
   },
   group: {
     id: {type: c.type.integer, primary: true, increments: true},
-    name: {type: c.type.string, size: 100, views: ['summary']},
+    name: {type: c.type.string, size: 100, views: ['summary', 'minimum']},
   },
   station: {
     id: {type: c.type.integer, primary: true, increments: true},
-    name: {type: c.type.string, size: 100}
+    name: {type: c.type.string, size: 100, views: ['minimum']}
   },
   actor: {
     id: {type: c.type.integer, primary: true, increments: true},
-    name: {type: c.type.string, size: 200},
+    name: {type: c.type.string, size: 200, views: ['minimum']},
     character: {hasOne: 'survivor'}
   }
 };
