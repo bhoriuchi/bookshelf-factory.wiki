@@ -5,7 +5,7 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
 ---
 ##### bookshelf-factory **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** Extensible Properties
 
-
+<br>
 ###### Relationships
 <table>
   <thead>
