@@ -16,3 +16,4 @@ bookshelf-factory is a tool that extends the [knex-schemer](https://github.com/b
 * [Save Resources](https://github.com/bhoriuchi/bookshelf-factory/wiki/Save-Resource)
 * [Delete Resources](https://github.com/bhoriuchi/bookshelf-factory/wiki/Delete-Resource)
 * [Bookshelf.js methods](https://github.com/bhoriuchi/bookshelf-factory/wiki/Bookshelf.js-Methods)
+* [Basic Example](https://github.com/bhoriuchi/bookshelf-factory/wiki/Basic-Example)
