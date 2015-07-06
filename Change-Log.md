@@ -1,0 +1,12 @@
+# Change Log
+---
+* **??/??/2015**
+  * added the ability to specify an array of properties to use as a view filter
+  * added save and delete functions
+* **6/26/2015**
+  * Realized that chaining the view and other functions would be better than passing them as arguments, so the getResources function now only takes the parameters you would normally pass to the bookshelf.js fetch functions
+  * added chainable view() function
+  * added getResource() function that intelligently gets the resource based on its primary key using a specified id
+  * added automatic idAttribute assignment based on primary and composite keys
+  * added prepareSchema function which will create junction tables and set foreignKey values for you automatically given a relationship
+  * updated to version **0.1.1**
