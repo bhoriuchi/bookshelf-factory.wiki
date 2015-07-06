@@ -1,6 +1,7 @@
 # Change Log
 ---
-* **??/??/2015**
+* **07/06/2015**
+  * created wiki
   * added the ability to specify an array of properties to use as a view filter
   * added save and delete functions
 * **6/26/2015**
