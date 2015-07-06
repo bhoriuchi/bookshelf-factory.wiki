@@ -10,6 +10,7 @@ var models = factory.create(schema);
 // forge the model and get all of its resources
 models.survivor.forge()
 .view('summary')
+.pretty()
 .query(function(qb) {
     qb.limit(1)
 })
@@ -17,6 +18,6 @@ models.survivor.forge()
 .getResources().then(function(results) {
 
     // pretty print the results to the console
-    console.log(JSON.stringify(results, null, ' '));
+    console.log(results);
 }); 
 ```
