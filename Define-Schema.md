@@ -1,6 +1,6 @@
 # Define Schema
 ---
-bookshelf-factory extends the [knex-schemer schema definition format](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition) or **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** to automatically build bookshelf models and create relationships. The benefit to this approach is that you can use the same object to define/create your database and build models with relationships. The **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** is extensible by nature, so additional properties can be added as needed
+bookshelf-factory extends the [knex-schemer schema definition format](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition) aka the **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** to automatically build bookshelf models and create relationships. The benefit to this approach is that you can use the same object to define/create your database and build models with relationships. The **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** is extensible by nature, so additional properties can be added as needed
 
 ---
 ##### bookshelf-factory **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** Extensible Properties
