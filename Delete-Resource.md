@@ -1,0 +1,3 @@
+# Delete Resource
+---
+under development
