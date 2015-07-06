@@ -7,9 +7,9 @@ The models created by bookshelf-factory are no different from models you would c
 // call the create function to create all the models
 var models = factory.create(schema);
 
-// forge the model and get all of its resources
+// forge the model and get 1 result of a survivor
+// that belongs to station 10
 models.survivor.forge()
-.view('summary')
 .pretty()
 .query(function(qb) {
     qb.limit(1)
