@@ -3,7 +3,7 @@
 The **.pretty()** function can be chained onto your request to produce a formatted JSON string. The function takes as an optional argument a spacing string. By default 2 spaces are used for each indent
 
 ---
-##### **.pretty(** [spacing] **)**
+**.pretty(** [spacing] **)**
 * **spacing**: a string that will be used in place of indent
 
 ##### Basic Example
