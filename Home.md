@@ -4,9 +4,9 @@ bookshelf-factory is a tool that extends the [knex-schemer](https://github.com/b
 
 # Usage
 ---
-* Install
-* Define
-* Set-up & Require
+* [Install](https://github.com/bhoriuchi/bookshelf-factory/wiki/Install)
+* [Define](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema)
+* [Set-up & Require](https://github.com/bhoriuchi/bookshelf-factory/wiki/Set-up-&-Require)
 * Create
 * View
 * Pretty Print
