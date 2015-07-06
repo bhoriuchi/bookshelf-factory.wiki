@@ -70,3 +70,36 @@ bookshelf-factory extends the [knex-schemer schema definition format](https://gi
     </tr>
   </tbody>
 </table>
+
+
+---
+##### Example
+```js
+// use the knex-schemer constants to define types
+var c = factory.schemer.constants;
+
+// define the schema
+var schema = {
+  survivor: {
+    sid: {type: c.type.integer, primary: true, increments: true, views: ['summary']},
+    name: {type: c.type.string, size: 100, views: ['summary']},
+    groups: {belongsToMany: 'group', views: ['summary']},
+    station_id: {type: c.type.integer},
+    station: {belongsTo: 'station', views: ['summary']},
+    notes: {type: c.type.string, size: 200, nullable: true, views: ['summary']}
+  },
+  group: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 100, views: ['summary']},
+  },
+  station: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 100}
+  },
+  actor: {
+    id: {type: c.type.integer, primary: true, increments: true},
+    name: {type: c.type.string, size: 200},
+    character: {hasOne: 'survivor'}
+  }
+};
+```
