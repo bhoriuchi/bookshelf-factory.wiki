@@ -48,10 +48,13 @@ var schema = {
 var models = factory.create(schema);
 
 // forge the model and get all of its resources
-models.survivor.forge().getResources().then(function(results) {
+models.survivor.forge()
+.pretty()
+.getResources()
+.then(function(results) {
 
     // pretty print the results to the console
-    console.log(JSON.stringify(results, null, ' '));
+    console.log(results);
 });
 ```
 ##### Output
