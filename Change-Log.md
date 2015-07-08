@@ -1,7 +1,7 @@
 # Change Log
 ---
 * **07/09/2015**
-  * added support for default values in model creation using defaultTo property in KSDF
+  * added support for default values in model creation using defaultTo property in the schema definition for the column
 * **07/06/2015**
   * created wiki
   * added the ability to specify an array of properties to use as a view filter
