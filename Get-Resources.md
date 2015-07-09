@@ -4,20 +4,10 @@
 
 see bookshelf.js documentation on [fetchAll](http://bookshelfjs.org/#Model-fetchAll) for more information on arguments
 
----
+
 **.getResources(** [fetchOptions], [jsonOptions] **)**
-
-
-# Get Resource
 ---
-.getResource allows you to select a single resource by id. In the background the function is using a where statement to match the id provided with the idAttribute set by the create process. The function takes the same optional options .getResources does
-
----
-**.getResource(** id, [fetchOptions], [jsonOptions] **)**
-
-
----
-##### Get Resources Example
+##### Example
 ```js
 // using the schema from Basic Example
 
@@ -33,7 +23,14 @@ models.survivor.forge()
 }); 
 ```
 
-##### Get Resource Example
+# Get Resource
+---
+.getResource allows you to select a single resource by id. In the background the function is using a where statement to match the id provided with the idAttribute set by the create process. The function takes the same optional options .getResources does
+
+
+**.getResource(** id, [fetchOptions], [jsonOptions] **)**
+---
+##### Example
 ```js
 // using the schema from Basic Example
 
