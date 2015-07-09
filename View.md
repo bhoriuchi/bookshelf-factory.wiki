@@ -8,7 +8,7 @@ To use a view simply chain the **.view()** function on your request
 * **viewName**: The name of the view
 * **propertyArray**: An array of properties to display (dot notation can be used to display related object properties)
 
-Calling the **.view()** function with no arguments returns all data in the model
+Chaining the **.view()** function with no arguments returns all data in the model
 
 ---
 ##### Example using viewName
