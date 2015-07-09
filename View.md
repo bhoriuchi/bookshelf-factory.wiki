@@ -1,12 +1,14 @@
 # View
 ---
-bookshelf-factory allows you define model views which are essentially a subset of the model data. To use a view, it must be defined in the [schema definition](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema#views) or you can create a dynamic view by supplying a propertyArray to the .view() function
+bookshelf-factory allows you define model views which are essentially a subset of the model data. To use a view, it must be defined in the [schema definition](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema#views) or you can create a dynamic view by supplying a propertyArray to the **.view()** function
 
 To use a view simply chain the **.view()** function on your request
 
 **.view(** [viewName | propertyArray] **)**
 * **viewName**: The name of the view
 * **propertyArray**: An array of properties to display (dot notation can be used to display related object properties)
+
+Calling the **.view()** function with no arguments returns all data in the model
 
 ---
 ##### Example using viewName
