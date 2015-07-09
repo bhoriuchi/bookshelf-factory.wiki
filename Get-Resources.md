@@ -6,6 +6,7 @@ see bookshelf.js documentation on [fetchAll](http://bookshelfjs.org/#Model-fetch
 
 
 **.getResources(** [fetchOptions], [jsonOptions] **)**
+
 ---
 ##### Example
 ```js
@@ -29,6 +30,7 @@ models.survivor.forge()
 
 
 **.getResource(** id, [fetchOptions], [jsonOptions] **)**
+
 ---
 ##### Example
 ```js
