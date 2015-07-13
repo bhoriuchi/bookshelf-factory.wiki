@@ -8,10 +8,30 @@
 
 ##### Example of a basic delete
 ```js
-models.survivor.forge().deleteResource(20);
+// create the models
+var models = factory.create(schema);
+
+// forge a survivor and save it w/o the id field to create a new entry
+models.survivor.forge()
+    .deleteResource(22)
+    .then(function(results) {
+
+    // print the results
+    console.log(results);
+});
 ```
 
 ##### Example of a force delete
 ```js
-models.survivor.forge().deleteResource(20, {force: true});
+// create the models
+var models = factory.create(schema);
+
+// forge a survivor and save it w/o the id field to create a new entry
+models.survivor.forge()
+    .deleteResource(22, {force: true})
+    .then(function(results) {
+
+    // print the results
+    console.log(results);
+});
 ```
