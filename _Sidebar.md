@@ -3,7 +3,7 @@
 * [Change Log](https://github.com/bhoriuchi/bookshelf-factory/wiki/Change-Log)
 * [Install](https://github.com/bhoriuchi/bookshelf-factory/wiki/Install)
 * [Define](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema)
-  ** [Prepare Schema](https://github.com/bhoriuchi/bookshelf-factory/wiki/Prepare-Schema)
+  * [Prepare Schema](https://github.com/bhoriuchi/bookshelf-factory/wiki/Prepare-Schema)
 * [Set-up & Require](https://github.com/bhoriuchi/bookshelf-factory/wiki/Set-up-&-Require)
 * [Create](https://github.com/bhoriuchi/bookshelf-factory/wiki/Create)
 * [View](https://github.com/bhoriuchi/bookshelf-factory/wiki/View)
