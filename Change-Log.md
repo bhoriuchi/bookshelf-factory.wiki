@@ -1,5 +1,8 @@
 # Change Log
 ---
+* **07/13/2015**
+  * completed saveResource and deleteResource functions that update relationships if present
+  * published version **0.1.2** to nmp
 * **07/09/2015**
   * added support for default values in model creation using defaultTo property in the schema definition for the column
   * expanded save function to check for required input on save, and validate all input against its defined type. also added the ability to update junction tables when a belongsToMany relationship is defined
