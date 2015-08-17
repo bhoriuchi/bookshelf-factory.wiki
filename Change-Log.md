@@ -1,5 +1,8 @@
 # Change Log
 ---
+* **08/17/2015**
+  * re-worked the getResources function to return deep results. also put in the ability to supply a maxDepth and failsafe for circular references to return the id and stop descending into the object
+  * added search functionality. versioned models must search specific fields instead of global
 * **07/30/2015**
   * added support for versioned objects in the prepareSchema and getResources methods. Still need to add support in the saveResource and deleteResource methods
 * **07/13/2015**
