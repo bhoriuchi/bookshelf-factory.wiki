@@ -1,5 +1,7 @@
 # Change Log
 ---
+* **08/18/2015**
+  * re-worked getResources yet again to support global searching on versioned models
 * **08/17/2015**
   * re-worked the getResources function to return deep results. also put in the ability to supply a maxDepth and failsafe for circular references to return the id and stop descending into the object. there still seems to be an issue with circular references on versioned models returning null instead of the id.
   * added search functionality. versioned models must search specific fields instead of global
