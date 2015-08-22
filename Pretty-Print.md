@@ -1,4 +1,5 @@
 # Pretty Print
+### Deprecated as of v0.1.3
 ---
 The **.pretty()** function can be chained onto your request to produce a formatted JSON string. The function takes as an optional argument a spacing string. By default 2 spaces are used for each indent
 
