@@ -3,6 +3,8 @@
 * **08/22/2015**
   * completed re-work of the saveResource function to allow deep-saves as well as bulk-saves. still requires bulk-save testing
   * deprecated the pretty() function. this was deprecated because it introduced too much complexity when working with deep objects and it is simple enough for the developer to pretty print the output if necessary
+  * re-organized project and broke most of the heavy code into one of many "utils" modules
+  * added protect, transform, saveTransform, and updateTransform options but are untested as of now
 * **08/18/2015**
   * re-worked getResources yet again to support global searching on versioned models
 * **08/17/2015**
