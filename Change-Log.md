@@ -4,7 +4,7 @@
   * completed re-work of the prepareSchema function to allow multiple relations between 2 tables and better support for relationships with versioned tables
   * fixed an issue where running a schema with versioned models through prepareSchema multiple times would create versioned models of the versioned models
   * added the omitForeign option to jsonOpts to remove foreignKeys from the output
-  * tested bulk saves. bulk updates needs to be tested
+  * tested bulk saves. bulk updates need to be tested
 * **08/22/2015**
   * completed re-work of the saveResource function to allow deep-saves as well as bulk-saves. still requires bulk-save testing
   * deprecated the pretty() function. this was deprecated because it introduced too much complexity when working with deep objects and it is simple enough for the developer to pretty print the output if necessary
