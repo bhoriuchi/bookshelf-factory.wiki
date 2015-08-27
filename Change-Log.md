@@ -2,6 +2,7 @@
 ---
 * **08/27/2015**
   * broke constants out into their own files and created a statics module. removed constants from the factory object and replaced most string literals in the code with pointers to statics module variables
+  * completed re-work of deleteResource method to handle multiple deletes and deletes of versioned models
 * **08/26/2015**
   * Introducing a major change. The get/save/remove/publish functions will now return a reference to the this object in order to support chaining the functions together (i.e. saveResource({...}).publish()). The current results from a get/save/remove/publish operation will be saved in model.results as a promise. An end() function has been added to return the results of the operation as a promise so that porting existing code to the new version only requires the addition of .end() before .then().
 * **08/25/2015**
