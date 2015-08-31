@@ -1,5 +1,8 @@
 # Change Log
 ---
+* **08/31/2015**
+  * added an optional transaction method for chained methods so that if 1 method in the chain throws an exception, the entire chain will not be committed. the factory method can be duplicated with a bookshelf/knex transaction passing the transaction object to the transaction method on the model as the first methods in the chain. example will be more clear
+  * updated each operation method to look for previous results and resolve the promise before continuing. this was done to support a chained transaction
 * **08/27/2015**
   * broke constants out into their own files and created a statics module. removed constants from the factory object and replaced most string literals in the code with pointers to statics module variables
   * completed re-work of deleteResource method to handle multiple deletes and deletes of versioned models
