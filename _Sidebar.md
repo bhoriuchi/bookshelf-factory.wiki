@@ -1,3 +1,5 @@
+* [Home](https://github.com/bhoriuchi/bookshelf-factory/wiki)
+* [Change Log](https://github.com/bhoriuchi/bookshelf-factory/wiki/Change-Log)
 * [Install](https://github.com/bhoriuchi/bookshelf-factory/wiki/Install)
 * [Define](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema)
 * [Set-up & Require](https://github.com/bhoriuchi/bookshelf-factory/wiki/Set-up-&-Require)
