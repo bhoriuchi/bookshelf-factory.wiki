@@ -2,7 +2,6 @@
 The following documentation applies to version 0.1.2, and may or may not apply to later versions.
 
 ---
-* [Home](https://github.com/bhoriuchi/bookshelf-factory/wiki)
 * [Create](https://github.com/bhoriuchi/bookshelf-factory/wiki/Create)
 * [View](https://github.com/bhoriuchi/bookshelf-factory/wiki/View)
 * [Pretty Print](https://github.com/bhoriuchi/bookshelf-factory/wiki/Pretty-Print)
