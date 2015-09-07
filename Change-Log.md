@@ -1,7 +1,7 @@
 # Change Log
 ---
 * **09/07/2015**
-  * Added activate, deactivate, and unpublish methods. Also finished the publish method. At this point 80% of the code from version 0.1.2 has been re-written.
+  * Added activate, deactivate, and unpublish methods. Also finished the publish method. At this point 80% of the code from version 0.1.2 has been re-written (rough estimate).
 * **08/31/2015**
   * added an optional transaction method for chained methods so that if 1 method in the chain throws an exception, the entire chain will not be committed. the factory method can be duplicated with a bookshelf/knex transaction passing the transaction object to the transaction method on the model as the first methods in the chain. example will be more clear
   * updated each operation method to look for previous results and resolve the promise before continuing. this was done to support a chained transaction
