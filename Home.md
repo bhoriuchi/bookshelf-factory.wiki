@@ -4,11 +4,11 @@ bookshelf-factory is a tool that extends the [knex-schemer](https://github.com/b
 
 [Change Log](https://github.com/bhoriuchi/bookshelf-factory/wiki/Change-Log)
 
-# Usage
+# Documentation
 ---
 * [Install](https://github.com/bhoriuchi/bookshelf-factory/wiki/Install)
 * [Define](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema)
 * [Set-up & Require](https://github.com/bhoriuchi/bookshelf-factory/wiki/Set-up-&-Require)
-* API
+* [API](https://github.com/bhoriuchi/bookshelf-factory/wiki/API)
   * [0.1.2](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-0.1.2)
   * [1.x.x](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-1.x.x)
