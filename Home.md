@@ -1,6 +1,6 @@
 # bookshelf-factory
 ---
-bookshelf-factory is a tool that extends the [knex-schemer](https://github.com/bhoriuchi/knex-schemer) schema definition format aka the **[KSDF](https://github.com/bhoriuchi/knex-schemer/wiki/Schema-Definition)** to produce an object containing [bookshelf.js](http://bookshelfjs.org/) models for each table defined. Using this tool you can define relationships between models as well as views for specific data. The tool also takes care of withRelated for you and provides a custom getResources function that allows you to combine all of the functionality into 1 function while still allowing you to use [knex.js](http://knexjs.org/) query functions
+bookshelf-factory is a tool that allows you to define [bookshelf.js](http://bookshelfjs.org/) models in JSON format and create them along with custom get, save, and delete functions that work with deeply nested objects. As of version 1.0.0 support for temporal/versioned objects has been included.
 
 [Change Log](https://github.com/bhoriuchi/bookshelf-factory/wiki/Change-Log)
 
