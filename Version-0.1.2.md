@@ -1,5 +1,4 @@
-# Version 0.1.2 API
----
+
 The following documentation applies to version 0.1.2, and may or may not apply to later versions.
 
 ---
