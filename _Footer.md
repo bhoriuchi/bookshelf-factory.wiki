@@ -1,0 +1,1 @@
+![bookshelf-factory](https://github.com/bhoriuchi/bookshelf-factory/blob/master/public/assets/images/bookshelf-factory.png)
