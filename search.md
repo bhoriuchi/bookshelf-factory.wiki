@@ -1,3 +1,12 @@
-#### search( [searchObjects | searchString] )
----
-The search method allows you to search the first level properties of a model
+<table>
+  <thead>
+    <tr>
+      <th bgcolor="#6EC5E9">model.search([search])</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
