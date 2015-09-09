@@ -6,7 +6,7 @@ The following documentation applies to version **1.0.0 and higher**. For documen
 * Methods
   * [factory.create()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.create())
   * [factory.getTime()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.time())
-  * factory.prepareSchema()
+  * [factory.prepareSchema()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.prepareSchema())
   * factory.transaction()
   * model.activate()
   * model.cloneResource()
