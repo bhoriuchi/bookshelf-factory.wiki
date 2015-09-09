@@ -17,7 +17,7 @@
           <td>
             <b>schema</b><br>
             Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u><br>
-            A JSON definition of all models using <a href="https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema">KSDF</a>.<br><br>
+            A JSON definition of all models using <a href="https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema">KSDF</a>.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>
             <i><b>Returns</b>: An <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u> containing the updated schema</i>
           </td>
         </tr>
