@@ -22,7 +22,7 @@ The following documentation applies to version **1.0.0 and higher**. For documen
   * model.publish()
   * model.reset()
   * model.saveResource()
-  * [model.search()](https://github.com/bhoriuchi/bookshelf-factory/wiki/search)
+  * [model.search()](https://github.com/bhoriuchi/bookshelf-factory/wiki/model.search())
   * model.transaction()
   * model.unpublish()
   * model.view()
