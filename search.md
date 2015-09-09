@@ -1,7 +1,7 @@
 <table width=100%>
   <tr><td></td></tr>
   <tr>
-    <td><b>model.search( search )</b></td>
+    <td><br><b>model.search( search )</b></td>
   </tr>
   <tr>
     <td>
@@ -10,7 +10,7 @@
       <br><br>
       <table width=100%>
         <tr>
-          <td><b>model.search( searchString )</td>
+          <td><br><b>model.search( searchString )</b></td>
         </tr>
         <tr>
           <td>
@@ -20,7 +20,7 @@
           </td>
         </tr>
         <tr>
-          <td><b>model.search( searchObject )</td>
+          <td><br><b>model.search( searchObject )</b></td>
         </tr>
         <tr>
           <td>
@@ -47,7 +47,7 @@
           </td>
         </tr>
         <tr>
-          <td><b>model.search( searchArray )</td>
+          <td><br><b>model.search( searchArray )</b></td>
         </tr>
         <tr>
           <td>
