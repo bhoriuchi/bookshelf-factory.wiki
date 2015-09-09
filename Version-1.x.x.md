@@ -4,7 +4,7 @@ The following documentation applies to version **1.0.0 and higher**. For documen
 
 ---
 * Methods
-  * factory.create()
+  * [factory.create()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.create())
   * factory.getTime()
   * factory.prepareSchema()
   * factory.transaction()
