@@ -3,11 +3,16 @@
 The following documentation applies to version **1.0.0 and higher**. For documentation on version 0.1.2, please see [API 0.1.2](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-0.1.2)
 
 ---
+* Objects
+  * global._factoryModels
+  * schema
+  * fetchOpts
+  * jsonOpts
 * Methods
   * [factory.create()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.create())
   * [factory.getTime()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.time())
   * [factory.prepareSchema()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.prepareSchema())
-  * factory.transaction()
+  * [factory.transaction()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.transaction())
   * model.activate()
   * model.cloneResource()
   * model.deactivate()
@@ -26,7 +31,4 @@ The following documentation applies to version **1.0.0 and higher**. For documen
   * model.transaction()
   * model.unpublish()
   * model.view()
-* Objects
-  * fetchOpts
-  * jsonOpts
-  * global._factoryModels
+
