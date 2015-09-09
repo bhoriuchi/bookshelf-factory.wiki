@@ -3,4 +3,30 @@
 The following documentation applies to version 1.0.0 and higher. For documentation on version 0.1.2, please see [API 0.1.2](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-0.1.2)
 
 ---
-* [model.search()](https://github.com/bhoriuchi/bookshelf-factory/wiki/search)
+* Methods
+  * factory.create()
+  * factory.getTime()
+  * factory.prepareSchema()
+  * factory.transaction()
+  * model.activate()
+  * model.cloneResource()
+  * model.deactivate()
+  * model.deleteResource()
+  * model.end()
+  * model.getRelations()
+  * model.getResource()
+  * model.getResources()
+  * model.href()
+  * model.order()
+  * model.print()
+  * model.publish()
+  * model.reset()
+  * model.saveResource()
+  * [model.search()](https://github.com/bhoriuchi/bookshelf-factory/wiki/search)
+  * model.transaction()
+  * model.unpublish()
+  * model.view()
+* Objects
+  * fetchOpts
+  * jsonOpts
+  * global._factoryModels
