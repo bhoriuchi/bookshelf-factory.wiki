@@ -1,6 +1,35 @@
-## model.search( [search] )
-Parameters
-<br>
+<table width=100%>
+  <tr><td></td></tr>
+  <tr>
+    <td><b>model.search( search )</b></td>
+  </tr>
+  <tr>
+    <td>
+      <br>
+      <b>Description:</b> Searches the top level model with the value specified
+      <br><br>
+      <table width=100%>
+        <tr>
+          <td><b>model.search( searchString )</td>
+        </tr>
+        <tr>
+          <td>
+            <b>searchString</b><br>
+            Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String">String</a></u><br>
+            A string that will be compared to each top level value of the model. Spaces are interpreted as delimiters so each word in the string must be found to return a result. Putting words in quotations will search for the enclosed phrase.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+**Parameters**
+
+| Name | Type | Description |
+|------|------|-------------|
+| search | object | 
+
 **[search]** *Array or String*
 
 &nbsp;&nbsp;&nbsp;&nbsp;Array
