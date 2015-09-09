@@ -19,7 +19,7 @@
             Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u><br>
             A JSON definition of all models using <a href="https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema">KSDF</a>.<br>
             <b>options</b>
-            Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u><br>
+            Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u> { prepareSchema: boolean }<br>
             <ul>
               <li>
                 <b>prepareSchema</b><br>
@@ -27,6 +27,7 @@
                 Optional: Tells the method what action to take when preparing the schema. Defaults to true
               </li>
             </ul>
+            Options to use when creating bookshelf.js models
           </td>
         </tr>
       </table>
