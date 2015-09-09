@@ -27,7 +27,8 @@
                 Optional: Tells the method what action to take when preparing the schema. Defaults to true
               </li>
             </ul>
-            Options to use when creating bookshelf.js models
+            Options to use when creating bookshelf.js models<br>
+            Returns: pointer to global._factoryModels
           </td>
         </tr>
       </table>
