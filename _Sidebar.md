@@ -3,6 +3,4 @@
 * [Install](https://github.com/bhoriuchi/bookshelf-factory/wiki/Install)
 * [Define](https://github.com/bhoriuchi/bookshelf-factory/wiki/Define-Schema)
 * [Set-up & Require](https://github.com/bhoriuchi/bookshelf-factory/wiki/Set-up-&-Require)
-* [API](https://github.com/bhoriuchi/bookshelf-factory/wiki/API)
-  * [0.1.2](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-0.1.2)
-  * [1.x.x](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-1.x.x)
+* [API](https://github.com/bhoriuchi/bookshelf-factory/wiki/Version-1.x.x)
