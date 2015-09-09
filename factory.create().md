@@ -28,7 +28,7 @@
               </li>
             </ul>
             Options to use when creating bookshelf.js models<br><br>
-            <b>Returns</b>: pointer to global._factoryModels
+            <i><b>Returns</b>: pointer to global._factoryModels</i>
           </td>
         </tr>
       </table>
