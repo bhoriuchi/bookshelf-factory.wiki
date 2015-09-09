@@ -26,7 +26,10 @@
   </tr>
 </table>
 
-#### Example
+#### Examples
+---
+##### Chained Transaction Using model.transaction()
+In this example the factory.transaction() method is passed a function that takes a transaction as its argument, and in the body of that function uses the model.transaction() method to set the transaction for the chain.
 ```js
 // chained transaction example
 return factory.transaction(function(t) {
@@ -37,6 +40,31 @@ return factory.transaction(function(t) {
   .transaction(t)
   .saveResource({name: 'Shopping'})
   .getResource();
+})
+.then(function(results) {
+	console.log(JSON.stringify(results, null, '  '));
+})
+.caught(function(e) {
+	console.log(e);
+});
+```
+
+##### Chained Transaction Using fetchOpts
+In this example the factory.transaction() method is passed a function that takes a transaction as its argument, and in the body of that function uses a fetchOpts object containing a transaction to execute the code in the same transaction.
+```js
+// chained transaction example
+return factory.transaction(function(t) {
+
+  // create a fetchOpts object that contains the transaction
+  var fetchOpts = {
+    transacting: t
+  };
+
+  // forge a model and pass the fetchOpts on each
+  // access method call in the chain
+  return global._factoryModels.list.forge()
+  .saveResource({name: 'Shopping'}, fetchOpts)
+  .getResource(fetchOpts);
 })
 .then(function(results) {
 	console.log(JSON.stringify(results, null, '  '));
