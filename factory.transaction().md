@@ -25,3 +25,23 @@
     </td>
   </tr>
 </table>
+
+#### Example
+```js
+// chained transaction example
+return factory.transaction(function(t) {
+
+  // forge a model and set the transaction on it before
+  // calling any of the access methods
+  return global._factoryModels.list.forge()
+  .transaction(t)
+  .saveResource({name: 'Shopping'})
+  .getResource();
+})
+.then(function(results) {
+	console.log(JSON.stringify(results, null, '  '));
+})
+.caught(function(e) {
+	console.log(e);
+});
+```
