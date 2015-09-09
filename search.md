@@ -1,8 +1,9 @@
 <table width=100%>
-  <tr><td></td></tr>
+
   <tr>
-    <td><br><b>model.search( search )</b></td>
+    <td><h3>model.search( search )</h3></td>
   </tr>
+  <tr><td></td></tr>
   <tr>
     <td>
       <br>
