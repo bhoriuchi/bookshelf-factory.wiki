@@ -1,6 +1,6 @@
-|  |
+| Description |
 |:--|
-| **Description:** Sets the search parameters to search the top level model with the value(s) specified. The method takes a string, search object, or array of search objects as its argument. |
+| Sets the search parameters to search the top level model with the value(s) specified. The method takes a string, search object, or array of search objects as its argument. |
 |  |
 | <br>**model.search(** `search` **)** |
 | *`Parameters`*<br>**`search`** [`String`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)<br>&nbsp;&nbsp;&nbsp;&nbsp;A string that will be compared to each top level value of the model<br><br>*`Returns`*: [`Object Reference`](https://developer.mozilla.org/en-US/docs/Glossary/Object_reference) `=>` [`Bookshelf.js Model`](http://bookshelfjs.org/#Model) |
