@@ -28,7 +28,7 @@
               </li>
             </ul>
             Options to use when creating bookshelf.js models<br><br>
-            <i><b>Returns</b>: An <a href="https://developer.mozilla.org/en-US/docs/Glossary/Object_reference">Object Reference</a> to global._factoryModels</i>
+            <i><b>Returns</b>: An <a href="https://developer.mozilla.org/en-US/docs/Glossary/Object_reference">Object Reference</a> to the version's model registry</i>
           </td>
         </tr>
       </table>
