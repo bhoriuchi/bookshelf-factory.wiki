@@ -7,7 +7,7 @@
   <tr>
     <td>
       <br>
-      <b>Description:</b> Creates bookshelf models with bookshelf-factory methods and stores them in the registry with a version number. If a single schema is passed to the create method, it will be stored in the registry as version 0.0.1. If a schema object array is passed, each set of models will be stored in the registry with their version number and will be accessible using the factory.models() method passing a version number as the parameter.
+      <b>Description:</b> Creates bookshelf models with bookshelf-factory methods and stores them in the registry under a version identifier. If no version is passed to the create method, it will be stored in the registry as version 0.0.1. Models are accessible using the factory.models() method with a version number as the parameter.
       <br><br>
       <table width=100%>
         <tr>
