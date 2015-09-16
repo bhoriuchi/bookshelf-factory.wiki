@@ -4,7 +4,7 @@ The following documentation applies to version **1.0.0 and higher**. For documen
 
 ---
 * Objects
-  * global._factoryModels
+  * registry
   * schema
   * fetchOpts
   * jsonOpts
