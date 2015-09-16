@@ -22,14 +22,16 @@
             Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a></u> { prepareSchema: boolean }<br>
             <ul>
               <li>
-                <b>prepareSchema=true</b><br>
+                <b>prepareSchema</b><br>
                 Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean">Boolean</a></u><br>
-                Optional: Tells the method what action to take when preparing the schema. Defaults to true
+                Optional: Tells the method what action to take when preparing the schema.<br>
+                <i>Default: true</i>
               </li>
               <li>
                 <b>version=0.0.1</b><br>
                 Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String">String</a></u><br>
-                Optional: Tells the method under what registry key to store the models. Defaults to "0.0.1"
+                Optional: Tells the method under what registry key to store the models.<br>
+                <i>Default: "0.0.1"</i>
               </li>
             </ul>
             Options to use when creating bookshelf.js models<br><br>
