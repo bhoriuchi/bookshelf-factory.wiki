@@ -4,6 +4,9 @@ The following documentation applies to version **1.0.0 and higher**. For documen
 
 ---
 * Objects
+  * config
+  * factory
+  * model
   * registry
   * schema
   * fetchOpts
