@@ -10,9 +10,9 @@ The following documentation applies to version **1.0.0 and higher**. For documen
   * jsonOpts
 * Methods
   * [factory.create()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.create())
-  * [factory.time()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.time())
   * factory.models()
   * [factory.prepareSchema()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.prepareSchema())
+  * [factory.time()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.time())
   * [factory.transaction()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.transaction())
   * model.activate()
   * model.cloneResource()
