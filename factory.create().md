@@ -28,7 +28,7 @@
                 <i>Default: true</i>
               </li>
               <li>
-                <b>version=0.0.1</b><br>
+                <b>version</b><br>
                 Type: <u><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String">String</a></u><br>
                 Optional: Tells the method under what registry key to store the models.<br>
                 <i>Default: "0.0.1"</i>
