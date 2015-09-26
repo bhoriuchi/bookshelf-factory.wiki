@@ -12,7 +12,6 @@ The following documentation applies to version **1.0.0 and higher**. For documen
   * fetchOpts
   * jsonOpts
 * Methods
-  * [factory.clone()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.clone())
   * [factory.create()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.create())
   * factory.models()
   * [factory.prepareSchema()](https://github.com/bhoriuchi/bookshelf-factory/wiki/factory.prepareSchema())
